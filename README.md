@@ -1,9 +1,7 @@
-```
 kristina@Ubuntu:~/hw01-hello$ node profile.js
-hi, i ${firstName} from ${city}. i am {age}, learning code: ${isLearningCode}, sessions done: ${sessionsDone}.
+hi, i kristina from Tbilisi. i am 23, learning code: true, sessions done: 2.
 string
-undefined
+number
 boolean
-kristina@Ubuntu:~/hw01-hello$ 
-```
+
 
